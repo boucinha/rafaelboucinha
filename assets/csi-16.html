@@ -50,6 +50,18 @@ legend{font-family:Georgia,serif;font-size:1.25rem;color:var(--marinho);padding:
 #resultado .botao:hover{background:var(--areia2)}
 footer{max-width:820px;margin:0 auto;padding:0 24px 50px;color:var(--muted);font-size:.88rem}
 @media(max-width:640px){main{padding:40px 18px 64px}fieldset{padding:22px 18px}.bipolar strong{min-width:78px;font-size:.92rem}.bipolar .opcoes span{width:42px;height:42px}.botao{width:100%}#resultado{padding:34px 22px}.logo{height:44px}}
+
+@media(max-width:760px){
+  .opcoes{flex-direction:column;flex-wrap:nowrap}
+  .opcoes label{width:100%}
+  .opcoes span{display:block;width:100%;text-align:center;padding:14px 18px}
+  .bipolar{flex-direction:column;align-items:stretch;gap:10px}
+  .bipolar strong{min-width:0;text-align:left}
+  .bipolar strong:last-child{text-align:right}
+  .bipolar .opcoes{flex-direction:row;flex-wrap:nowrap;justify-content:space-between;width:100%}
+  .bipolar .opcoes label{width:auto}
+  .bipolar .opcoes span{width:44px;height:44px;padding:0;display:grid;place-items:center}
+}
 </style>
 </head>
 <body>
