@@ -236,3 +236,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:650;line-height:1.12;margin:0 0 22
 /* Versão 8.3: botão da chamada final azul marinho, branco ao passar o mouse */
 .final-cta .button-hero{background:#16324f;border-color:#16324f;color:#ffffff}
 .final-cta .button-hero:hover{background:#ffffff;border-color:#ffffff;color:#16324f}
+
+/* Versão 8.4: Ver o Instagram como botão, na cor argila do link */
+.button-instagram{background:transparent;color:#8c4a30;border-color:#8c4a30;margin-left:14px}
+.button-instagram:hover{background:#8c4a30;border-color:#8c4a30;color:#ffffff}
+@media(max-width:640px){.button-instagram{margin-left:0;margin-top:12px}}
