@@ -87,12 +87,16 @@ footer{max-width:820px;margin:0 auto;padding:0 24px 50px;color:var(--muted);font
   <a class="voltar" href="../">Voltar ao site</a>
 </header>
 <main>
+  <div id="tela-inicial">
   <p class="eyebrow">Diagnóstico da satisfação conjugal</p>
   <h1>Como está a satisfação no seu <em>relacionamento hoje?</em></h1>
   <p class="intro">Responda às 16 perguntas do Índice de Satisfação Conjugal, CSI-16, pensando no seu relacionamento atual. Leva poucos minutos e o resultado aparece na hora, nesta mesma página.</p>
   <div class="aviso">Suas respostas não são enviadas nem armazenadas. O cálculo acontece só no seu aparelho. Este instrumento é um ponto de partida para reflexão e não substitui uma avaliação clínica.</div>
-  <div class="progresso"><small id="progresso-texto">0 de 16 respondidas</small><div class="barra"><span id="progresso-barra"></span></div></div>
-  <form id="csi" novalidate>
+  <div class="acoes"><button class="botao" type="button" id="iniciar">Iniciar</button></div>
+  </div>
+  <p class="eyebrow" id="titulo-curto" style="display:none">Diagnóstico da satisfação conjugal</p>
+  <div class="progresso" id="progresso" style="display:none"><small id="progresso-texto">0 de 16 respondidas</small><div class="barra"><span id="progresso-barra"></span></div></div>
+  <form id="csi" novalidate style="display:none">
     <div id="perguntas"></div>
     <div class="acoes">
       <button class="botao botao-claro" type="button" id="voltar" disabled>Voltar</button>
@@ -213,6 +217,15 @@ form.addEventListener("change",function(){
   },280);
 });
 document.getElementById("limpar").addEventListener("click",function(){setTimeout(function(){mostrar(0);},50);});
+
+document.getElementById("iniciar").addEventListener("click",function(){
+  document.getElementById("tela-inicial").style.display="none";
+  document.getElementById("titulo-curto").style.display="block";
+  document.getElementById("progresso").style.display="block";
+  form.style.display="block";
+  mostrar(0);
+  window.scrollTo({top:0,behavior:"smooth"});
+});
 mostrar(0);
 </script>
 </body>
