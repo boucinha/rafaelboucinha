@@ -193,6 +193,9 @@ form.addEventListener("submit",function(e){
   document.getElementById("interpretacao").textContent=texto;
   var msg="Olá, fiz o Diagnóstico da Satisfação Conjugal (CSI-16) no site e meu resultado foi "+total+" de 81 pontos ("+faixa+"). Quero informações sobre o atendimento.";
   document.getElementById("whats").href="https://wa.me/5551997926063?text="+encodeURIComponent(msg);
+  form.style.display="none";
+  document.getElementById("progresso").style.display="none";
+  document.getElementById("titulo-curto").style.display="none";
   var res=document.getElementById("resultado");res.style.display="block";
   res.scrollIntoView({behavior:"smooth",block:"start"});
 });
