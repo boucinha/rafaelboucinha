@@ -252,3 +252,19 @@ h1,h2,h3{font-family:var(--serif);font-weight:650;line-height:1.12;margin:0 0 22
 .related .wrap,.related .post-grid{max-width:1200px;margin-left:auto;margin-right:auto}
 .related .post-card{background:#fff;box-shadow:0 14px 34px rgba(22,50,79,.12)}
 @media(max-width:640px){.related{padding:44px 20px}.share-button{flex:1}}
+
+/* Formulário de contato */
+.form-wrap{max-width:760px}
+.form-wrap .valores{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 34px}
+.form-wrap .valor{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.form-wrap .valor strong{display:block;font-family:var(--serif);font-size:1.15rem;color:var(--dark);margin-bottom:6px}
+.form-wrap .valor .preco{font-size:1.5rem;font-weight:700;color:var(--terra)}
+.form-wrap .valor p{margin:4px 0 0;color:var(--muted);font-size:.92rem}
+.form-wrap label.campo{display:block;font-weight:600;color:var(--dark);margin:0 0 22px}
+.form-wrap label.campo span{display:block;margin-bottom:8px}
+.form-wrap input,.form-wrap select,.form-wrap textarea{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit}
+.form-wrap .botao{display:inline-flex;align-items:center;justify-content:center;width:100%;padding:16px 28px;border:0;border-radius:99px;background:var(--dark);color:#fff;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.form-wrap .botao:hover{background:var(--terra)}
+.form-wrap .aviso{background:var(--beige2);border-radius:12px;padding:16px 20px;color:var(--muted);font-size:.92rem;margin:0 0 26px}
+.form-wrap #sucesso{display:none;text-align:center;padding:40px 0}
+@media(max-width:640px){.form-wrap .valores{grid-template-columns:1fr}}
