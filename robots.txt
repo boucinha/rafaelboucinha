@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-Sitemap: https://02da8a41.rafaelboucinha.pages.dev/sitemap.xml
+Sitemap: https://rafaelboucinha.pages.dev/sitemap.xml

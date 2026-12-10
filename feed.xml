@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Psicólogo Rafael Boucinha</title>
-    <link href="https://02da8a41.rafaelboucinha.pages.dev/feed.xml" rel="self" />
-    <link href="https://02da8a41.rafaelboucinha.pages.dev" />
+    <link href="https://rafaelboucinha.pages.dev/feed.xml" rel="self" />
+    <link href="https://rafaelboucinha.pages.dev" />
     <updated>2026-12-09T23:21:40-03:00</updated>
     <author>
         <name>Rafael Boucinha</name>
     </author>
-    <id>https://02da8a41.rafaelboucinha.pages.dev</id>
+    <id>https://rafaelboucinha.pages.dev</id>
 
     <entry>
         <title>Teste</title>
         <author>
             <name>Rafael Boucinha</name>
         </author>
-        <link href="https://02da8a41.rafaelboucinha.pages.dev/teste-2.html"/>
-        <id>https://02da8a41.rafaelboucinha.pages.dev/teste-2.html</id>
+        <link href="https://rafaelboucinha.pages.dev/teste-2.html"/>
+        <id>https://rafaelboucinha.pages.dev/teste-2.html</id>
 
         <updated>2026-12-09T23:21:40-03:00</updated>
             <summary type="html">
