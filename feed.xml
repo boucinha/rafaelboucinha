@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Psicólogo Rafael Boucinha</title>
-    <link href="https://github.com/boucinha/rafaelboucinha/feed.xml" rel="self" />
-    <link href="https://github.com/boucinha/rafaelboucinha" />
+    <link href="https://rafaelboucinha.rmboucinha.workers.dev/feed.xml" rel="self" />
+    <link href="https://rafaelboucinha.rmboucinha.workers.dev" />
     <updated>2026-12-09T23:21:40-03:00</updated>
     <author>
         <name>Rafael Boucinha</name>
     </author>
-    <id>https://github.com/boucinha/rafaelboucinha</id>
+    <id>https://rafaelboucinha.rmboucinha.workers.dev</id>
 
     <entry>
         <title>Teste</title>
         <author>
             <name>Rafael Boucinha</name>
         </author>
-        <link href="https://github.com/boucinha/rafaelboucinha/teste-2.html"/>
-        <id>https://github.com/boucinha/rafaelboucinha/teste-2.html</id>
+        <link href="https://rafaelboucinha.rmboucinha.workers.dev/teste-2.html"/>
+        <id>https://rafaelboucinha.rmboucinha.workers.dev/teste-2.html</id>
 
         <updated>2026-12-09T23:21:40-03:00</updated>
             <summary type="html">
