@@ -278,3 +278,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:650;line-height:1.12;margin:0 0 22
 .faq details[open ] .faq-mais{transform:rotate(45deg)}
 .faq details p{margin:0 4px 20px;color:rgba(255,255,255,.92)}
 .faq details a{color:#fff;font-weight:700}
+
+/* Titulo do artigo: so um pouco maior que os subtitulos */
+.article h1{font-size:clamp(1.85rem,3vw,2.35rem);line-height:1.2;max-width:720px;margin-left:auto;margin-right:auto}
+.article-body h2{font-size:1.65rem;line-height:1.3}
+.article-body h3{font-size:1.3rem;line-height:1.35}
