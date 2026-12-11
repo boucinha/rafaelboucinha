@@ -3,6 +3,7 @@
   var f=e.target;
   if(!f.nome.value.trim()||!f.telefone.value.trim()||!f.tipo.value){alert("Preencha nome, telefone com WhatsApp e tipo de atendimento.");return;}
   var dados={data:new Date().toLocaleString("pt-BR"),nome:f.nome.value.trim(),telefone:f.telefone.value.trim(),tipo:f.tipo.value,momento:f.momento.value.trim(),horario:f.horario.value.trim()};
+  
   if(PLANILHA_URL){
     var fd=new FormData();Object.keys(dados).forEach(function(k){fd.append(k,dados[k]);});
     fetch(PLANILHA_URL,{method:"POST",mode:"no-cors",body:fd}).catch(function(){});
