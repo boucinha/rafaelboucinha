@@ -71,6 +71,9 @@
     if(comecou)return;
     comecou=true;
     track('lead_form_start',{formulario:'contato',primeiro_campo:e.target&&e.target.name?e.target.name:'desconhecido'});
+    if(!window.acolherModoTeste){
+      if(window.gtag)gtag('event','conversion',{'send_to':'AW-17681404712/6VriCMrIv8wdEKimk-9B','value':5,'currency':'BRL'});
+    }
   }
   formulario.addEventListener('focusin',registrarInicio);
   formulario.addEventListener('input',registrarInicio);
@@ -154,7 +157,7 @@
 
     track('lead_form_submit',{formulario:'contato',origem_tipo:dados.origem});
     if(!window.acolherModoTeste){
-      if(window.gtag)gtag('event','conversion',{'send_to':'AW-17681404712/ZzUrCN2LnModEKimk-9B'});
+      if(window.gtag)gtag('event','conversion',{'send_to':'AW-17681404712/ZzUrCN2LnModEKimk-9B','value':100,'currency':'BRL'});
     }
 
     var msg='Olá, Dr. Rafael. Meu nome é '+dados.nome+'. Procuro '+dados.tipo.toLowerCase()+'. Gostaria de informações sobre o atendimento e da conversa breve de triagem.';
