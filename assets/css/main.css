@@ -266,6 +266,11 @@ h1,h2,h3{font-family:var(--serif);font-weight:650;line-height:1.12;margin:0 0 22
 .form-wrap .botao{display:inline-flex;align-items:center;justify-content:center;width:100%;padding:16px 28px;border:0;border-radius:99px;background:var(--dark);color:#fff;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
 .form-wrap .botao:hover{background:var(--terra)}
 .form-wrap .aviso{background:var(--beige2);border-radius:12px;padding:16px 20px;color:var(--muted);font-size:.92rem;margin:0 0 26px}
+.form-wrap .obrigatorios{color:var(--muted);font-size:.92rem;margin:-8px 0 26px}
+.form-wrap .valor-selecionado{background:#fff;border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:12px;padding:16px 20px;color:var(--dark);margin:-6px 0 26px}
+.form-wrap .valor-selecionado[hidden]{display:none}
+.form-wrap .opcional{color:var(--terra);font-size:.85em;font-weight:700}
+.form-wrap .confianca{color:var(--dark);line-height:1.55;margin:0 0 16px}
 .form-wrap #sucesso{display:none;text-align:center;padding:40px 0}
 @media(max-width:640px){.form-wrap .valores{grid-template-columns:1fr}}
 
